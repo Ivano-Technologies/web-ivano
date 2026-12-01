@@ -133,7 +133,7 @@ export default function RefundsPage() {
 
       <h2>8. Questions</h2>
       <p>
-        {mail} · Ivano Technologies Ltd · {SITE.rc} · {SITE.legalAddress}
+        {mail} · {SITE.publicAddressLine}
       </p>
     </LegalPage>
   );

@@ -1,5 +1,5 @@
 import type { Product } from "./products.ts";
-import { POSTAL_ADDRESS, SITE, SOCIAL_LINKS } from "./site.ts";
+import { SITE, SOCIAL_LINKS } from "./site.ts";
 
 /** Absolute URLs that leave the site (canonical, og:url, JSON-LD, sitemap). */
 export const CANONICAL_ORIGIN = SITE.webHref;
@@ -8,10 +8,12 @@ export const ORGANIZATION_JSON_LD_NAME = "Ivano Technologies Ltd";
 export const ORGANIZATION_LOGO_PATH = "/android-chrome-512x512.png";
 export const ORGANIZATION_ID = `${CANONICAL_ORIGIN}/#organization`;
 
-/** JSON-LD PostalAddress, derived from SITE/POSTAL_ADDRESS so the lines cannot drift. */
+/** JSON-LD PostalAddress without street or postal code. */
 export const ORGANIZATION_POSTAL_ADDRESS = {
   "@type": "PostalAddress",
-  ...POSTAL_ADDRESS,
+  addressLocality: "Abuja",
+  addressRegion: "FCT",
+  addressCountry: "NG",
 } as const;
 
 export const MARKETING_PATHS = [
