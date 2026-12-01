@@ -99,14 +99,11 @@ describe("SEO structured data and Kompleet links", () => {
     assert.deepEqual(organization.address, {
       ...ORGANIZATION_POSTAL_ADDRESS,
     });
-    assert.equal(
-      ORGANIZATION_POSTAL_ADDRESS.streetAddress,
-      "Shop B18, Saham Plaza, No. 10 Alexandria Crescent",
-    );
-    assert.equal(
-      ORGANIZATION_POSTAL_ADDRESS.streetAddress,
-      POSTAL_ADDRESS.streetAddress,
-    );
+    assert.equal(ORGANIZATION_POSTAL_ADDRESS.addressLocality, "Abuja");
+    assert.equal(ORGANIZATION_POSTAL_ADDRESS.addressRegion, "FCT");
+    assert.equal(ORGANIZATION_POSTAL_ADDRESS.addressCountry, "NG");
+    assert.equal("streetAddress" in ORGANIZATION_POSTAL_ADDRESS, false);
+    assert.equal("postalCode" in ORGANIZATION_POSTAL_ADDRESS, false);
     assert.equal(SITE.legalAddress, LEGAL_ADDRESS);
     assert.equal(
       SITE.legalAddress,
@@ -119,6 +116,7 @@ describe("SEO structured data and Kompleet links", () => {
 
     const serialized = JSON.stringify(organizationJsonLd());
     assert.equal(FORBIDDEN_JSON_LD.test(serialized), false);
+    assert.equal(/Saham|Alexandria|Wuse|Kumasi|904101|streetAddress|postalCode/i.test(serialized), false);
     JSON.parse(serialized);
   });
 

@@ -30,7 +30,7 @@ export default function AboutPage() {
           <div className="explore-panels">
             <div className="explore-panel warm" data-reveal>
               <h3>{SITE.location}</h3>
-              <p>Wuse 2 office · registered with the Corporate Affairs Commission.</p>
+              <p>Abuja office · registered with the Corporate Affairs Commission.</p>
             </div>
             <div className="explore-panel cool" data-reveal>
               <h3>Products and services</h3>

@@ -22,9 +22,10 @@ export const PHONES = [
 ] as const;
 
 /**
- * Registered/office postal address parts. JSON-LD PostalAddress and
- * SITE.legalAddress are built from this so they cannot drift.
+ * Registered/office postal address parts. SITE.legalAddress (Privacy Policy
+ * only) is built from this so it cannot drift.
  * FCT is allowed here; the LOCATION lock does not apply.
+ * Do not use the street parts on other public pages or in JSON-LD.
  */
 export const POSTAL_ADDRESS = {
   streetAddress: "Shop B18, Saham Plaza, No. 10 Alexandria Crescent",
@@ -35,6 +36,10 @@ export const POSTAL_ADDRESS = {
 
 export const LEGAL_ADDRESS =
   `${POSTAL_ADDRESS.streetAddress}, ${POSTAL_ADDRESS.addressLocality}, ${POSTAL_ADDRESS.addressRegion}, ${POSTAL_ADDRESS.addressCountry}` as const;
+
+/** Short public line for pages other than Privacy. */
+export const PUBLIC_ADDRESS_LINE =
+  "Ivano Technologies Ltd, RC 9326735, Abuja, Nigeria" as const;
 
 export const SITE = {
   name: "Ivano Technologies",
@@ -53,15 +58,17 @@ export const SITE = {
   webDisplay: "www.ivanotechnologies.com",
   webHref: "https://www.ivanotechnologies.com",
   location: LOCATION,
-  /** Area and city, shown on About. Contact shows the building (contactOffice). */
-  officeArea: `Wuse 2, ${LOCATION}`,
-  /** Contact page office line only (Kezie, 28 Oct). About and structured data keep officeArea. */
-  contactOffice: "Saham Plaza, Wuse 2 Abuja",
+  /** City line on About. */
+  officeArea: "Abuja, Nigeria",
+  /** Contact page Office line. */
+  contactOffice: "Abuja, Nigeria",
   /**
-   * Registered/office postal address. Use on Terms, Privacy and Refunds only.
+   * Registered/office postal address. Use on Privacy only.
    * FCT is allowed here; the LOCATION lock does not apply to this line.
    */
   legalAddress: LEGAL_ADDRESS,
+  /** Short public address for Terms, Refunds, Cookies and similar footers. */
+  publicAddressLine: PUBLIC_ADDRESS_LINE,
   // ?v=5: fresh CDN cache key for the v2.4 profile (RC 9326735).
   pdfHref: "/company-profile.pdf?v=5",
   pdfFilename: "Ivano Technologies Company Profile.pdf",
