@@ -125,7 +125,7 @@ export default function CookiesPage() {
       </p>
 
       <p className="legal-sign">
-        Ivano Technologies Ltd · {SITE.rc} · {SITE.officeArea}
+        {SITE.publicAddressLine}
       </p>
     </LegalPage>
   );

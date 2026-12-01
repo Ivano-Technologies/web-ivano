@@ -24,7 +24,7 @@ export default function TermsPage() {
         limited by shares registered in Nigeria with the Corporate Affairs
         Commission under <strong>{SITE.rc}</strong> (&quot;Ivano&quot;,
         &quot;we&quot;, &quot;us&quot;, &quot;our&quot;). Our registered
-        address and office is {SITE.legalAddress}.
+        address and office is {SITE.publicAddressLine}.
       </p>
       <p>Contact: {mail}.</p>
       <p>
@@ -283,7 +283,7 @@ export default function TermsPage() {
       </p>
 
       <p className="legal-sign">
-        Ivano Technologies Ltd · {SITE.rc} · {SITE.legalAddress} · {mail}
+        {SITE.publicAddressLine} · {mail}
       </p>
     </LegalPage>
   );
