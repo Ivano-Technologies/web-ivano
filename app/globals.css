@@ -801,7 +801,7 @@ section { padding: 2.5rem 0; position: relative; }
 .thumb-card[data-highlight="kompleet"] .thumb-shot,
 .card[data-highlight="kompleet"] .thumb-shot {
   object-fit: cover;
-  object-position: 50% 80%;
+  object-position: 50% 50%;
 }
 .thumb-media.t1 { background: linear-gradient(160deg, #1A2838, #0E1520 70%); }
 .thumb-media.t2 { background: linear-gradient(145deg, #152030, #1E3548 50%, #0F1824); }
@@ -971,9 +971,9 @@ section { padding: 2.5rem 0; position: relative; }
   line-height: 1.55;
 }
 .kompleet-offer .thumb-media {
-  height: 140px;
+  height: auto;
   min-height: 0;
-  aspect-ratio: auto;
+  aspect-ratio: 16 / 10;
   flex: 0 0 auto;
 }
 .plan-grid {
@@ -1037,11 +1037,9 @@ section { padding: 2.5rem 0; position: relative; }
   gap: 0.75rem 1.25rem;
 }
 @media (min-width: 768px) {
-  .kompleet-offer .thumb-media { height: 180px; }
   .plan-grid { grid-template-columns: 1fr 1fr; }
 }
 @media (min-width: 1280px) {
-  .kompleet-offer .thumb-media { height: 220px; }
   .plan-grid { grid-template-columns: repeat(4, 1fr); }
 }
 .products-legal-line {
