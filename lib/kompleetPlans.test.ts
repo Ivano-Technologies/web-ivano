@@ -38,7 +38,6 @@ const EXPECTED = [
       "Unlimited invoicing",
       "VAT report",
       "Send invoices by WhatsApp",
-      "NRS e-invoicing for turnover below ₦25m",
     ],
     cta: "Choose Plus",
     primary: false,

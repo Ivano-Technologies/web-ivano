@@ -89,7 +89,6 @@ export const KOMPLEET_PLANS: readonly KompleetPlan[] = [
       "Unlimited invoicing",
       "VAT report",
       "Send invoices by WhatsApp",
-      "NRS e-invoicing for turnover below ₦25m",
     ],
     cta: "Choose Plus",
     href: KOMPLEET_SIGNUP_HREF,
