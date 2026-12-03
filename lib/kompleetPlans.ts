@@ -89,7 +89,7 @@ export const KOMPLEET_PLANS: readonly KompleetPlan[] = [
       "Unlimited invoicing",
       "VAT report",
       "Send invoices by WhatsApp",
-      "NRS e-invoicing for turnover below ₦25m",
+      "NRS e invoicing (coming soon)",
     ],
     cta: "Choose Plus",
     href: KOMPLEET_SIGNUP_HREF,
@@ -106,7 +106,7 @@ export const KOMPLEET_PLANS: readonly KompleetPlan[] = [
     features: [
       "Daily sales and stock",
       "Owner reports by email",
-      "Cash Flow",
+      "NRS e invoicing (coming soon)",
     ],
     cta: "Choose Pro",
     href: KOMPLEET_SIGNUP_HREF,
@@ -120,7 +120,9 @@ export const KOMPLEET_PLANS: readonly KompleetPlan[] = [
     priceLabel: monthlyLabel(11_500),
     priceSubline: annualSubline(115_000),
     everythingIn: "Everything in Pro.",
-    features: [],
+    features: [
+      "NRS e invoicing (coming soon)",
+    ],
     cta: "Choose Max",
     href: KOMPLEET_SIGNUP_HREF,
     primary: false,

@@ -38,7 +38,7 @@ const EXPECTED = [
       "Unlimited invoicing",
       "VAT report",
       "Send invoices by WhatsApp",
-      "NRS e-invoicing for turnover below ₦25m",
+      "NRS e invoicing (coming soon)",
     ],
     cta: "Choose Plus",
     primary: false,
@@ -54,7 +54,7 @@ const EXPECTED = [
     features: [
       "Daily sales and stock",
       "Owner reports by email",
-      "Cash Flow",
+      "NRS e invoicing (coming soon)",
     ],
     cta: "Choose Pro",
     primary: false,
@@ -67,7 +67,9 @@ const EXPECTED = [
     priceLabel: "₦11,500 a month",
     priceSubline: "or ₦115,000 a year. VAT included",
     everythingIn: "Everything in Pro.",
-    features: [],
+    features: [
+      "NRS e invoicing (coming soon)",
+    ],
     cta: "Choose Max",
     primary: false,
   },
