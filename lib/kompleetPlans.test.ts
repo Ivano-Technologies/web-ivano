@@ -38,6 +38,7 @@ const EXPECTED = [
       "Unlimited invoicing",
       "VAT report",
       "Send invoices by WhatsApp",
+      "NRS e-invoicing (coming soon)",
     ],
     cta: "Choose Plus",
     primary: false,
@@ -53,6 +54,7 @@ const EXPECTED = [
     features: [
       "Daily sales and stock",
       "Owner reports by email",
+      "NRS e-invoicing (coming soon)",
     ],
     cta: "Choose Pro",
     primary: false,
@@ -68,6 +70,7 @@ const EXPECTED = [
     features: [
       "Advanced reports",
       "Priority support",
+      "NRS e-invoicing (coming soon)",
     ],
     cta: "Choose Max",
     primary: false,
