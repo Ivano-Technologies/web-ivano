@@ -22,7 +22,7 @@ export const KOMPLEET_LOGIN_HREF = `${KOMPLEET_ORIGIN}/login`;
 export const KOMPLEET_PRICING_HREF = `${KOMPLEET_ORIGIN}/pricing`;
 
 export const KOMPLEET_PLANS_INTRO =
-  "Start on Free and move up when your business needs more. Every price includes VAT. Pay monthly, or pay yearly.";
+  "Start on Free and move up when your business needs more. Every price includes VAT. Pay monthly or yearly.";
 
 export const KOMPLEET_PLANS_UPGRADE_NOTE =
   "Upgrades from Free are set up by our team for now. Choose a plan in Billing after you sign up and we'll move your business across.";
@@ -106,7 +106,6 @@ export const KOMPLEET_PLANS: readonly KompleetPlan[] = [
     features: [
       "Daily sales and stock",
       "Owner reports by email",
-      "NRS e invoicing (coming soon)",
     ],
     cta: "Choose Pro",
     href: KOMPLEET_SIGNUP_HREF,
@@ -119,8 +118,9 @@ export const KOMPLEET_PLANS: readonly KompleetPlan[] = [
     priceAnnualNaira: 115_000,
     priceLabel: monthlyLabel(11_500),
     priceSubline: annualSubline(115_000),
-    everythingIn: "Everything in Pro.",
+    everythingIn: "Everything in Pro, plus:",
     features: [
+      "Room for an even bigger team",
       "NRS e invoicing (coming soon)",
     ],
     cta: "Choose Max",
