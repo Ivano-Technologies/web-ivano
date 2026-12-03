@@ -89,7 +89,7 @@ export const KOMPLEET_PLANS: readonly KompleetPlan[] = [
       "Unlimited invoicing",
       "VAT report",
       "Send invoices by WhatsApp",
-      "NRS e-invoicing (coming soon)",
+      "NRS e invoicing (coming soon)",
     ],
     cta: "Choose Plus",
     href: KOMPLEET_SIGNUP_HREF,
@@ -106,7 +106,7 @@ export const KOMPLEET_PLANS: readonly KompleetPlan[] = [
     features: [
       "Daily sales and stock",
       "Owner reports by email",
-      "NRS e-invoicing (coming soon)",
+      "NRS e invoicing (coming soon)",
     ],
     cta: "Choose Pro",
     href: KOMPLEET_SIGNUP_HREF,
@@ -123,7 +123,7 @@ export const KOMPLEET_PLANS: readonly KompleetPlan[] = [
     features: [
       "Advanced reports",
       "Priority support",
-      "NRS e-invoicing (coming soon)",
+      "NRS e invoicing (coming soon)",
     ],
     cta: "Choose Max",
     href: KOMPLEET_SIGNUP_HREF,
