@@ -106,6 +106,7 @@ export const KOMPLEET_PLANS: readonly KompleetPlan[] = [
     features: [
       "Daily sales and stock",
       "Owner reports by email",
+      "Cash Flow",
     ],
     cta: "Choose Pro",
     href: KOMPLEET_SIGNUP_HREF,
@@ -118,11 +119,8 @@ export const KOMPLEET_PLANS: readonly KompleetPlan[] = [
     priceAnnualNaira: 115_000,
     priceLabel: monthlyLabel(11_500),
     priceSubline: annualSubline(115_000),
-    everythingIn: "Everything in Pro, plus:",
-    features: [
-      "Advanced reports",
-      "Priority support",
-    ],
+    everythingIn: "Everything in Pro.",
+    features: [],
     cta: "Choose Max",
     href: KOMPLEET_SIGNUP_HREF,
     primary: false,

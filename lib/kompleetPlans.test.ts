@@ -54,6 +54,7 @@ const EXPECTED = [
     features: [
       "Daily sales and stock",
       "Owner reports by email",
+      "Cash Flow",
     ],
     cta: "Choose Pro",
     primary: false,
@@ -65,11 +66,8 @@ const EXPECTED = [
     priceAnnualNaira: 115_000,
     priceLabel: "₦11,500 a month",
     priceSubline: "or ₦115,000 a year. VAT included",
-    everythingIn: "Everything in Pro, plus:",
-    features: [
-      "Advanced reports",
-      "Priority support",
-    ],
+    everythingIn: "Everything in Pro.",
+    features: [],
     cta: "Choose Max",
     primary: false,
   },
