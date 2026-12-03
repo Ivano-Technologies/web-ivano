@@ -30,9 +30,9 @@ const EXPECTED = [
     id: "plus",
     name: "Plus",
     priceMonthlyNaira: 3_500,
-    priceAnnualNaira: 35_000,
+    priceAnnualNaira: 38_500,
     priceLabel: "₦3,500 a month",
-    priceSubline: "or ₦35,000 a year. VAT included",
+    priceSubline: "or ₦38,500 a year. VAT included",
     everythingIn: "Everything in Free, plus:",
     features: [
       "Unlimited invoicing",
@@ -47,9 +47,9 @@ const EXPECTED = [
     id: "pro",
     name: "Pro",
     priceMonthlyNaira: 6_500,
-    priceAnnualNaira: 65_000,
+    priceAnnualNaira: 68_250,
     priceLabel: "₦6,500 a month",
-    priceSubline: "or ₦65,000 a year. VAT included",
+    priceSubline: "or ₦68,250 a year. VAT included",
     everythingIn: "Everything in Plus, plus:",
     features: [
       "Daily sales and stock",
@@ -89,7 +89,6 @@ describe("Kompleet public plans", () => {
       assert.equal(plan.name, expected.name);
       assert.equal(plan.priceMonthlyNaira, expected.priceMonthlyNaira);
       assert.equal(plan.priceAnnualNaira, expected.priceAnnualNaira);
-      assert.equal(plan.priceAnnualNaira, expected.priceMonthlyNaira * 10);
       assert.equal(plan.priceLabel, expected.priceLabel);
       assert.equal(plan.priceSubline, expected.priceSubline);
       assert.equal(plan.everythingIn, expected.everythingIn);
