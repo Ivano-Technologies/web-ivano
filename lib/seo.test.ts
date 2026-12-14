@@ -132,7 +132,7 @@ describe("SEO structured data and Kompleet links", () => {
     );
     assert.equal(
       kompleet.description,
-      "Stress free bookkeeping and invoicing for Nigerian businesses: bank statement imports, simple invoicing and clean financial reports.",
+      "Calm bookkeeping and invoicing for growing businesses. Bank statement imports and clean financial reports.",
     );
     assert.equal(kompleet.applicationCategory, "BusinessApplication");
     assert.equal(kompleet.operatingSystem, "Web");

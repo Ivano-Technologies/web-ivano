@@ -68,7 +68,7 @@ export const KOMPLEET_PLANS: readonly KompleetPlan[] = [
     priceLabel: monthlyLabel(0),
     priceSubline: annualSubline(0),
     features: [
-      "Up to 100 invoices a year",
+      "Up to 10 invoices a month",
       "Expense tracking",
       "Bank statement import",
       "Profit and Loss and balance sheet",
@@ -86,9 +86,8 @@ export const KOMPLEET_PLANS: readonly KompleetPlan[] = [
     priceSubline: annualSubline(38_500),
     everythingIn: "Everything in Free, plus:",
     features: [
-      "Unlimited invoicing",
+      "50 invoices a month",
       "VAT report",
-      "Send invoices by WhatsApp",
       "NRS e invoicing (coming soon)",
     ],
     cta: "Choose Plus",
@@ -104,8 +103,8 @@ export const KOMPLEET_PLANS: readonly KompleetPlan[] = [
     priceSubline: annualSubline(68_250),
     everythingIn: "Everything in Plus, plus:",
     features: [
-      "Daily sales and stock",
-      "Owner reports by email",
+      "200 invoices a month",
+      "Dailee sales and stock",
     ],
     cta: "Choose Pro",
     href: KOMPLEET_SIGNUP_HREF,
@@ -120,6 +119,7 @@ export const KOMPLEET_PLANS: readonly KompleetPlan[] = [
     priceSubline: annualSubline(115_000),
     everythingIn: "Everything in Pro, plus:",
     features: [
+      "500 invoices a month",
       "Room for an even bigger team",
       "NRS e invoicing (coming soon)",
     ],
