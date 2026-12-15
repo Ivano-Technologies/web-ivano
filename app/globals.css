@@ -2046,6 +2046,9 @@ html.cookie-banner-open .site-footer {
   html:not([data-theme="dark"]) .site-footer a, html:not([data-theme="dark"]) .footer-bottom { color: var(--p3-footer-text); }
   html:not([data-theme="dark"]) .site-footer a:hover { color: var(--p3-footer-strong); }
   html:not([data-theme="dark"]) .footer-bottom { border-top-color: var(--p3-footer-rule); }
+  html:not([data-theme="dark"]) .footer-handle { color: var(--p3-footer-text); }
+  .site-footer .footer-social a.footer-icon { color: var(--p3-footer-text); }
+  html:not([data-theme="dark"]) .site-footer :focus-visible { outline-color: #F07A62; }
 
   /* Inner pages (About, Products, Services, Contact, legal). Not in the
      prototype: the light scheme is site wide, so these surfaces follow the
