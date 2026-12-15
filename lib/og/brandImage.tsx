@@ -8,14 +8,14 @@ import { OG_SIZE } from "./constants";
 export { OG_ALT, OG_CONTENT_TYPE, OG_SIZE } from "./constants";
 
 /* Brand tokens from app/globals.css (dark default). */
-const BG = "#141B26";
-const BG_DEEP = "#0F141C";
-const BODY = "#9AA3AE";
+const BG = "#0A1E5E";
+const BG_DEEP = "#07143F";
+const BODY = "#DCE5ED";
 const ACCENT = "#E0442E";
-const BORDER = "#2A3342";
+const BORDER = "#2E4A7D";
 
 /**
- * Renders the share card: navy background, the locked nav lockup (IV mark plus
+ * Renders the share card: deep Egyptian background, the locked nav lockup (IV mark plus
  * wordmark, same paths as components/NavBrand.tsx) and the home hero tagline
  * verbatim. Built at build time, so assets are read from the repo.
  */

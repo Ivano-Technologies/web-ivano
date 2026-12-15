@@ -25,14 +25,14 @@ export type GlobePalette = {
 };
 
 export const DARK_GLOBE_PALETTE: GlobePalette = {
-  ocean0: "#0D1520",
-  ocean1: "#070B12",
-  ocean2: "#04070C",
-  land: "#84909E",
-  landDark: "#5C6673",
-  landLight: "#9AA3AE",
-  grid: "rgba(154, 163, 174, 0.28)",
-  rim: "rgba(154, 163, 174, 0.16)",
+  ocean0: "#1034A6",
+  ocean1: "#0A1E5E",
+  ocean2: "#07143F",
+  land: "#8FA8BF",
+  landDark: "#5B7A99",
+  landLight: "#DCE5ED",
+  grid: "rgba(220, 229, 237, 0.28)",
+  rim: "rgba(220, 229, 237, 0.16)",
   markerFill: "rgba(224, 68, 46, 0.92)",
   markerRing: "rgba(224, 68, 46, 0.45)",
 };
