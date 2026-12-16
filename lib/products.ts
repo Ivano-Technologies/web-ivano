@@ -40,9 +40,9 @@ export const PRODUCTS: Product[] = [
     badge: "product",
     badgeLabel: "Product",
     description:
-      "Bookkeeping and invoicing for small and medium-sized businesses: bank imports, simple invoicing and clean financial reports.",
+      "Calm bookkeeping and invoicing for growing businesses. Bank imports and clean financial reports.",
     homeDescription:
-      "Bookkeeping and invoicing for small and medium-sized businesses: bank imports, simple invoicing and clean financial reports.",
+      "Calm bookkeeping and invoicing for growing businesses. Bank imports and clean financial reports.",
     href: KOMPLEET_HREF,
     cta: KOMPLEET_SEE_CTA,
     image: "/products/kompleet-art.png",

@@ -18,7 +18,7 @@ const EXPECTED = [
     priceSubline: "VAT included",
     everythingIn: undefined,
     features: [
-      "Up to 100 invoices a year",
+      "Up to 10 invoices a month",
       "Expense tracking",
       "Bank statement import",
       "Profit and Loss and balance sheet",
@@ -35,9 +35,8 @@ const EXPECTED = [
     priceSubline: "or ₦38,500 a year. VAT included",
     everythingIn: "Everything in Free, plus:",
     features: [
-      "Unlimited invoicing",
+      "50 invoices a month",
       "VAT report",
-      "Send invoices by WhatsApp",
       "NRS e invoicing (coming soon)",
     ],
     cta: "Choose Plus",
@@ -52,8 +51,8 @@ const EXPECTED = [
     priceSubline: "or ₦68,250 a year. VAT included",
     everythingIn: "Everything in Plus, plus:",
     features: [
-      "Daily sales and stock",
-      "Owner reports by email",
+      "200 invoices a month",
+      "Dailee sales and stock",
     ],
     cta: "Choose Pro",
     primary: false,
@@ -67,6 +66,7 @@ const EXPECTED = [
     priceSubline: "or ₦115,000 a year. VAT included",
     everythingIn: "Everything in Pro, plus:",
     features: [
+      "500 invoices a month",
       "Room for an even bigger team",
       "NRS e invoicing (coming soon)",
     ],
@@ -110,6 +110,15 @@ describe("Kompleet public plans", () => {
     );
     for (const plan of KOMPLEET_PLANS) {
       assert.equal(plan.href.includes("?plan="), false);
+    }
+  });
+
+  it("never describes a plan as unlimited or uses the old yearly Free cap", () => {
+    for (const plan of KOMPLEET_PLANS) {
+      for (const line of plan.features) {
+        assert.equal(line.includes("Unlimited"), false);
+        assert.equal(line.includes("100 invoices a year"), false);
+      }
     }
   });
 });
