@@ -18,7 +18,7 @@ const EXPECTED = [
     priceSubline: "VAT included",
     everythingIn: undefined,
     features: [
-      "Up to 100 invoices a year",
+      "Up to 10 invoices a month",
       "Expense tracking",
       "Bank statement import",
       "Profit and Loss and balance sheet",
@@ -30,15 +30,14 @@ const EXPECTED = [
     id: "plus",
     name: "Plus",
     priceMonthlyNaira: 3_500,
-    priceAnnualNaira: 35_000,
+    priceAnnualNaira: 38_500,
     priceLabel: "₦3,500 a month",
-    priceSubline: "or ₦35,000 a year. VAT included",
+    priceSubline: "or ₦38,500 a year. VAT included",
     everythingIn: "Everything in Free, plus:",
     features: [
-      "Unlimited invoicing",
+      "50 invoices a month",
       "VAT report",
-      "Send invoices by WhatsApp",
-      "NRS e-invoicing for turnover below ₦25m",
+      "NRS e invoicing (coming soon)",
     ],
     cta: "Choose Plus",
     primary: false,
@@ -47,13 +46,13 @@ const EXPECTED = [
     id: "pro",
     name: "Pro",
     priceMonthlyNaira: 6_500,
-    priceAnnualNaira: 65_000,
+    priceAnnualNaira: 68_250,
     priceLabel: "₦6,500 a month",
-    priceSubline: "or ₦65,000 a year. VAT included",
+    priceSubline: "or ₦68,250 a year. VAT included",
     everythingIn: "Everything in Plus, plus:",
     features: [
-      "Daily sales and stock",
-      "Owner reports by email",
+      "200 invoices a month",
+      "Dailee sales and stock",
     ],
     cta: "Choose Pro",
     primary: false,
@@ -67,8 +66,9 @@ const EXPECTED = [
     priceSubline: "or ₦115,000 a year. VAT included",
     everythingIn: "Everything in Pro, plus:",
     features: [
-      "Advanced reports",
-      "Priority support",
+      "500 invoices a month",
+      "Room for an even bigger team",
+      "NRS e invoicing (coming soon)",
     ],
     cta: "Choose Max",
     primary: false,
@@ -89,7 +89,6 @@ describe("Kompleet public plans", () => {
       assert.equal(plan.name, expected.name);
       assert.equal(plan.priceMonthlyNaira, expected.priceMonthlyNaira);
       assert.equal(plan.priceAnnualNaira, expected.priceAnnualNaira);
-      assert.equal(plan.priceAnnualNaira, expected.priceMonthlyNaira * 10);
       assert.equal(plan.priceLabel, expected.priceLabel);
       assert.equal(plan.priceSubline, expected.priceSubline);
       assert.equal(plan.everythingIn, expected.everythingIn);
@@ -111,6 +110,15 @@ describe("Kompleet public plans", () => {
     );
     for (const plan of KOMPLEET_PLANS) {
       assert.equal(plan.href.includes("?plan="), false);
+    }
+  });
+
+  it("never describes a plan as unlimited or uses the old yearly Free cap", () => {
+    for (const plan of KOMPLEET_PLANS) {
+      for (const line of plan.features) {
+        assert.equal(line.includes("Unlimited"), false);
+        assert.equal(line.includes("100 invoices a year"), false);
+      }
     }
   });
 });

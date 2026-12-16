@@ -55,7 +55,7 @@ function productSameAs(product: Product, url: string): string[] {
 }
 
 export const KOMPLEET_SOFTWARE_APPLICATION_DESCRIPTION =
-  "Stress free bookkeeping and invoicing for Nigerian businesses: bank statement imports, simple invoicing and clean financial reports.";
+  "Calm bookkeeping and invoicing for growing businesses. Bank statement imports and clean financial reports.";
 export const PMS_SOFTWARE_APPLICATION_DESCRIPTION =
   "Hospitality property management: bookings, guests, units and messaging across booking channels.";
 
